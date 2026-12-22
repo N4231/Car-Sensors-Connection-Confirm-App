@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- プラグの本体部分 (52-74) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M29,52 h50 v17 a5,5 0 0 1 -5,5 h-40 a5,5 0 0 1 -5,-5 z" />
+
+    <!-- 左側の 'A' (14-52: きれいなゴシック体) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39.5,14 L49,52 H43.5 L42,44 H37 L35.5,52 H30 Z M39.5,23 L37.5,39 H41.5 Z" />
+
+    <!-- 右側の 'A' (14-52: きれいなゴシック体) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68.5,14 L78,52 H72.5 L71,44 H66 L64.5,52 H59 Z M68.5,23 L66.5,39 H70.5 Z" />
+
+    <!-- 接続コード (74-94: 太さ20、垂直中央配置を維持) -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="20"
+        android:strokeLineCap="round"
+        android:pathData="M54,74 v20" />
+</vector>

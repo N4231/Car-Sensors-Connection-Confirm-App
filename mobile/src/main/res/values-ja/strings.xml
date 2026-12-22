@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">車両センサー接続確認</string>
+    <string name="connection_status">Android Auto: %1$s</string>
+    <string name="status_connected_projection">プロジェクション中 (Android Auto)</string>
+    <string name="status_connected_native">ネイティブ接続中</string>
+    <string name="status_disconnected">切断中</string>
+    <string name="status_unknown">不明な接続状態</string>
+    <string name="wired_connection">有線接続</string>
+    <string name="wireless_connection">無線接続</string>
+    <string name="host_api_level">ホストAPIレベル: %1$d</string>
+
+    <string name="permission_location_ok">位置情報権限: 許可済み</string>
+    <string name="permission_location_ng">位置情報権限: 未許可</string>
+    <string name="button_request_permission">権限を許可する</string>
+    <string name="internal_log">内部ログ: %1$s</string>
+
+    <string name="section_dhu_basic">DHU 基本情報 (API 3+)</string>
+    <string name="section_dhu_advanced">DHU 高度な情報 (API 5+)</string>
+    <string name="section_phone">スマートフォンからの情報</string>
+
+    <string name="label_speed">車速</string>
+    <string name="label_location">GPS 座標 (車両由来)</string>
+    <string name="label_altitude">高度</string>
+    <string name="label_accuracy">位置精度</string>
+    <string name="label_odometer">走行距離</string>
+    <string name="label_etc">ETCカード</string>
+    <string name="label_fuel_type">使用可能燃料</string>
+    <string name="label_car_model">車両モデル</string>
+    <string name="label_compass">車両コンパス</string>
+    <string name="label_daynight">昼夜モード</string>
+    <string name="day_mode">昼 (Day)</string>
+    <string name="night_mode_text">夜 (Night)</string>
+    <string name="label_dhu_gyro">DHU ジャイロ</string>
+    <string name="label_dhu_accel">DHU 加速度</string>
+
+    <string name="label_exterior_dim">外装寸法</string>
+    <string name="label_climate_profile">空調プロファイル</string>
+    <string name="label_fuel_level">燃料/バッテリー残量</string>
+    <string name="label_range">航続可能距離</string>
+    <string name="label_ev_status">EVポート状態</string>
+
+    <string name="label_satellites">GPS衛星数 (使用中)</string>
+    <string name="label_phone_gyro">スマホ ジャイロ</string>
+    <string name="label_phone_accel">スマホ 加速度</string>
+    <string name="label_phone_battery">スマホ電池残量</string>
+
+    <string name="status_data_success">正常</string>
+    <string name="status_data_waiting">データ待ち...</string>
+    <string name="status_data_unavailable">車両未対応/データなし</string>
+    <string name="status_data_unimplemented">ホスト未実装</string>
+    <string name="status_data_denied">権限エラー</string>
+    <string name="status_data_none">なし</string>
+
+    <string name="etc_inserted">挿入済み (有効)</string>
+    <string name="etc_invalid">挿入済み (無効)</string>
+    <string name="etc_not_inserted">未挿入</string>
+
+    <string name="fuel_unleaded">無鉛ガソリン</string>
+    <string name="fuel_leaded">有鉛ガソリン</string>
+    <string name="fuel_diesel_1">軽油1</string>
+    <string name="fuel_diesel_2">軽油2</string>
+    <string name="fuel_biodiesel">バイオディーゼル</string>
+    <string name="fuel_e85">E85</string>
+    <string name="fuel_lpg">LPG</string>
+    <string name="fuel_cng">CNG</string>
+    <string name="fuel_lng">LNG</string>
+    <string name="fuel_electric">電気</string>
+    <string name="fuel_hydrogen">水素</string>
+    <string name="fuel_other">その他</string>
+
+    <string name="ev_port_open">開</string>
+    <string name="ev_port_closed">閉</string>
+    <string name="ev_connected">接続中</string>
+    <string name="ev_disconnected">未接続</string>
+</resources>

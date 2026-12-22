@@ -1,0 +1,24 @@
+Copyright (c) 2026 N4231. All rights reserved.
+
+【使用許諾条件 / License Terms】
+
+1. 使用の許諾 (Permitted Use)
+本ソフトウェアは、個人・法人を問わず、無償で自由に使用（ダウンロード、インストール、実行、および本リポジトリ上でのソースコード閲覧）することができます。
+Permission is hereby granted, free of charge, to any person to download, install, execute, and use this software, as well as to view its source code in this repository.
+
+2. 禁止事項 (Restrictions)
+著作権者の事前の書面による許可なく、以下の行為を行うことを禁止します。
+Without prior written permission from the copyright holder, the following actions are strictly prohibited:
+
+  (1) 改変の禁止 (No Modification)
+      本ソフトウェアおよびそのソースコードの全部または一部を改変、翻案、リバースエンジニアリング、または派生物を作成すること。
+      Modifying, adapting, reverse-engineering, or creating derivative works based on all or any part of this software or its source code.
+
+  (2) 再配布の禁止 (No Redistribution)
+      本ソフトウェアおよびそのソースコードの全部または一部を、ソースコードまたはバイナリ（APK・AAB等）の形式を問わず、第三者へ再配布、公開、転載、販売、またはサブライセンスすること。
+      Redistributing, publishing, reposting, selling, or sublicensing all or any part of this software or its source code, whether in source or binary (APK, AAB, etc.) form, to any third party.
+
+3. 免責事項 (Disclaimer of Warranty & Limitation of Liability)
+本ソフトウェアは「現状有姿（AS IS）」で提供され、明示または黙示を問わず、商品性、特定目的への適合性、権利非侵害を含むいかなる保証も行いません。
+本ソフトウェアの使用または使用不能によって発生したいかなる損害や問題についても、著作権者および開発者は一切の責任を負いません。
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

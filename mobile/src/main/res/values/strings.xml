@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Car Sensors Confirm</string>
+    <string name="connection_status">Android Auto: %1$s</string>
+    <string name="status_connected_projection">Projecting (Android Auto)</string>
+    <string name="status_connected_native">Native Connected</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_unknown">Unknown Connection</string>
+    <string name="wired_connection">Wired</string>
+    <string name="wireless_connection">Wireless</string>
+    <string name="host_api_level">Host API Level: %1$d</string>
+
+    <string name="permission_location_ok">Location Permission: Granted</string>
+    <string name="permission_location_ng">Location Permission: Denied</string>
+    <string name="button_request_permission">Grant Permissions</string>
+    <string name="internal_log">Internal Log: %1$s</string>
+
+    <string name="section_dhu_basic">DHU Basic Info (API 3+)</string>
+    <string name="section_dhu_advanced">DHU Advanced Info (API 5+)</string>
+    <string name="section_phone">Smartphone Info</string>
+
+    <string name="label_speed">Vehicle Speed</string>
+    <string name="label_location">GPS Coordinates (Vehicle)</string>
+    <string name="label_altitude">Altitude</string>
+    <string name="label_accuracy">Position Accuracy</string>
+    <string name="label_odometer">Odometer</string>
+    <string name="label_etc">Toll Card (ETC)</string>
+    <string name="label_fuel_type">Fuel Types</string>
+    <string name="label_car_model">Vehicle Model</string>
+    <string name="label_compass">Vehicle Compass</string>
+    <string name="label_daynight">Day/Night Mode</string>
+    <string name="day_mode">Day</string>
+    <string name="night_mode_text">Night</string>
+    <string name="label_dhu_gyro">DHU Gyroscope</string>
+    <string name="label_dhu_accel">DHU Accelerometer</string>
+
+    <string name="label_exterior_dim">Exterior Dimensions</string>
+    <string name="label_climate_profile">Climate Profile</string>
+    <string name="label_fuel_level">Fuel/Battery Level</string>
+    <string name="label_range">Remaining Range</string>
+    <string name="label_ev_status">EV Port Status</string>
+
+    <string name="label_satellites">GPS Satellites (In Use)</string>
+    <string name="label_phone_gyro">Phone Gyroscope</string>
+    <string name="label_phone_accel">Phone Accelerometer</string>
+    <string name="label_phone_battery">Phone Battery</string>
+
+    <string name="status_data_success">OK</string>
+    <string name="status_data_waiting">Waiting for data...</string>
+    <string name="status_data_unavailable">Vehicle Unavailable</string>
+    <string name="status_data_unimplemented">Host Unimplemented</string>
+    <string name="status_data_denied">Permission Denied</string>
+    <string name="status_data_none">N/A</string>
+
+    <string name="etc_inserted">Inserted (Valid)</string>
+    <string name="etc_invalid">Inserted (Invalid)</string>
+    <string name="etc_not_inserted">Not Inserted</string>
+
+    <string name="fuel_unleaded">Unleaded</string>
+    <string name="fuel_leaded">Leaded</string>
+    <string name="fuel_diesel_1">Diesel 1</string>
+    <string name="fuel_diesel_2">Diesel 2</string>
+    <string name="fuel_biodiesel">Biodiesel</string>
+    <string name="fuel_e85">E85</string>
+    <string name="fuel_lpg">LPG</string>
+    <string name="fuel_cng">CNG</string>
+    <string name="fuel_lng">LNG</string>
+    <string name="fuel_electric">Electric</string>
+    <string name="fuel_hydrogen">Hydrogen</string>
+    <string name="fuel_other">Other</string>
+
+    <string name="ev_port_open">Open</string>
+    <string name="ev_port_closed">Closed</string>
+    <string name="ev_connected">Connected</string>
+    <string name="ev_disconnected">Disconnected</string>
+</resources>

@@ -1,0 +1,46 @@
+# Built application files & release outputs
+*.apk
+*.aab
+*.ap_
+*.idsig
+*.dex
+*.dm
+output-metadata.json
+/mobile/release/
+/mobile/debug/
+/automotive/release/
+/automotive/debug/
+
+# Keystore / Signing files
+*.jks
+*.keystore
+keystore.properties
+
+# Gradle & build directories
+.gradle/
+/build/
+**/build/
+
+# Local configuration file (SDK path, etc.)
+local.properties
+/local.properties
+
+# IntelliJ / Android Studio / Kotlin
+*.iml
+/.idea/
+.idea/
+/.kotlin/
+.kotlin/
+
+# AI / Agent working directories
+/.artifacts/
+.artifacts/
+
+# Native build & captures
+/captures
+.externalNativeBuild
+.cxx
+
+# OS-specific files
+.DS_Store
+Thumbs.db
